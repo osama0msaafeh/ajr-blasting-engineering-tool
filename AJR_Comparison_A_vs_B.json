@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "rd_1797019069460",
+    "name": "أسلوب B: Tricone + Emulsion + Electronic",
+    "operator": "أسامة معن المساعفة",
+    "project": "منجم B (حفر Tricone + Emulsion + Electronic)",
+    "savedAt": "12/11/2026, 7:57:49 PM",
+    "metrics": {
+      "grid-res-total-cost": {
+        "raw": "22,784.02",
+        "num": 22784.02
+      },
+      "grid-res-direct-cost": {
+        "raw": "22,784.02",
+        "num": 22784.02
+      },
+      "grid-res-explosive-cost": {
+        "raw": "12,087.00",
+        "num": 12087
+      },
+      "grid-res-blast-labor-cost": {
+        "raw": "0.00",
+        "num": 0
+      },
+      "grid-res-drilling-cost": {
+        "raw": "9,809.02",
+        "num": 9809.02
+      },
+      "grid-res-accessory-cost": {
+        "raw": "888.00",
+        "num": 888
+      },
+      "grid-res-combined-cost-tonne": {
+        "raw": "0.75",
+        "num": 0.75
+      },
+      "grid-res-total-holes": {
+        "raw": "48",
+        "num": 48
+      },
+      "grid-res-charge-hole": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-total-exp": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-b": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-s": {
+        "raw": "4.40",
+        "num": 4.4
+      },
+      "grid-res-pf": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-rock-tons": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-hole-delay": {
+        "raw": "18",
+        "num": 18
+      },
+      "calc-pit-name": {
+        "raw": "منجم B (حفر Tricone + Emulsion + Electronic)",
+        "num": null
+      },
+      "calc-hole-length": {
+        "raw": "16.35",
+        "num": 16.35
+      },
+      "calc-total-drill-length": {
+        "raw": "784.8",
+        "num": 784.8000000000001
+      },
+      "calc-total-time-hr": {
+        "raw": "26.30",
+        "num": 26.304000000000006
+      },
+      "calc-cost-per-hour": {
+        "raw": "866.18",
+        "num": 866.180809002433
+      },
+      "calc-cost-per-day": {
+        "raw": "6929.45",
+        "num": 6929.446472019464
+      }
+    },
+    "snapshot": {
+      "values": {
+        "unit-system-select": {
+          "value": "metric"
+        },
+        "input-operator-name": {
+          "value": "أسامة معن المساعفة"
+        },
+        "input-project-name": {
+          "value": "منجم B (حفر Tricone + Emulsion + Electronic)"
+        },
+        "btype": {
+          "value": "tricone"
+        },
+        "d-steel-rho": {
+          "value": ""
+        },
+        "d-rho": {
+          "value": "2650"
+        },
+        "d-sonic-c": {
+          "value": ""
+        },
+        "d-d-known": {
+          "value": ""
+        },
+        "d-pot": {
+          "value": ""
+        },
+        "d-impact-v": {
+          "value": ""
+        },
+        "d-pr-known": {
+          "value": "31.2"
+        },
+        "d-d-new": {
+          "value": "127"
+        },
+        "d-cr-psi": {
+          "value": "14000"
+        },
+        "d-extra-p": {
+          "value": ""
+        },
+        "d-extra-d": {
+          "value": ""
+        },
+        "d-extra-rc": {
+          "value": ""
+        },
+        "d-extra-eg": {
+          "value": ""
+        },
+        "d-extra-ng": {
+          "value": ""
+        },
+        "d-extra-lf": {
+          "value": ""
+        },
+        "d-extra-ip": {
+          "value": ""
+        },
+        "fluid-medium": {
+          "value": "mist"
+        },
+        "fluid-hole": {
+          "value": "0.127"
+        },
+        "fluid-pipe": {
+          "value": ""
+        },
+        "fluid-air": {
+          "value": ""
+        },
+        "fluid-water": {
+          "value": ""
+        },
+        "fluid-rop": {
+          "value": ""
+        },
+        "d-bit-d": {
+          "value": "127"
+        },
+        "d-nr-rpm": {
+          "value": ""
+        },
+        "d-er-thrust": {
+          "value": ""
+        },
+        "d-elimit": {
+          "value": ""
+        },
+        "d-k-hard": {
+          "value": ""
+        },
+        "d-quartz-pct": {
+          "value": ""
+        },
+        "d-extra-cr": {
+          "value": "14000"
+        },
+        "d-bench-h": {
+          "value": "15"
+        },
+        "d-hole-inclination": {
+          "value": "10"
+        },
+        "d-hole-azimuth": {
+          "value": "135"
+        },
+        "d-subdrill-j": {
+          "value": "1.1"
+        },
+        "d-pr-active": {
+          "value": "0.52"
+        },
+        "d-spacing-s": {
+          "value": "4.4"
+        },
+        "d-burden-b": {
+          "value": "3.6"
+        },
+        "d-tower-type": {
+          "value": "0.5"
+        },
+        "d-efficiency": {
+          "value": "0.85"
+        },
+        "d-collar-err": {
+          "value": "0.10"
+        },
+        "d-ang-dev": {
+          "value": "1.0"
+        },
+        "d-extra-life": {
+          "value": "1200"
+        },
+        "d-extra-change": {
+          "value": "15"
+        },
+        "b-aws-exp": {
+          "value": "1150"
+        },
+        "b-rho-exp": {
+          "value": "1.25"
+        },
+        "b-vod-exp": {
+          "value": "4800"
+        },
+        "b-j-heat": {
+          "value": ""
+        },
+        "b-diam-mm": {
+          "value": "127"
+        },
+        "b-mw-exp": {
+          "value": ""
+        },
+        "b-elem-x": {
+          "value": ""
+        },
+        "b-elem-y": {
+          "value": ""
+        },
+        "b-elem-z": {
+          "value": ""
+        },
+        "b-temp-c": {
+          "value": ""
+        },
+        "b-extra-hp": {
+          "value": ""
+        },
+        "b-extra-he": {
+          "value": ""
+        },
+        "b-extra-qp": {
+          "value": ""
+        },
+        "b-extra-nqv": {
+          "value": ""
+        },
+        "b-extra-ngas": {
+          "value": ""
+        },
+        "b-extra-pressure": {
+          "value": ""
+        },
+        "b-extra-volume": {
+          "value": ""
+        },
+        "b-initiation-type": {
+          "value": "electric"
+        },
+        "b-booster-type": {
+          "value": "electronic_booster"
+        },
+        "b-nonel-holes": {
+          "value": "48"
+        },
+        "b-nonel-downline-len": {
+          "value": "17.3"
+        },
+        "b-nonel-trunk-spacing": {
+          "value": "4.4"
+        },
+        "b-nonel-surface-delay": {
+          "value": "18"
+        },
+        "b-nonel-in-hole-delay": {
+          "value": ""
+        },
+        "b-nonel-rows": {
+          "value": "4"
+        },
+        "b-nonel-row-delay": {
+          "value": "43"
+        },
+        "b-booster-unit-mass": {
+          "value": "0.45"
+        },
+        "b-booster-length": {
+          "value": "0.14"
+        },
+        "b-det-category": {
+          "value": "electric_short"
+        },
+        "b-wire-material": {
+          "value": "custom"
+        },
+        "b-r-det": {
+          "value": ""
+        },
+        "b-elec-circuit-type": {
+          "value": "series"
+        },
+        "b-n-caps": {
+          "value": "48"
+        },
+        "b-parallel-rows": {
+          "value": "4"
+        },
+        "b-wire-len": {
+          "value": ""
+        },
+        "b-wire-r-per-1000": {
+          "value": ""
+        },
+        "b-connecting-wire-r": {
+          "value": ""
+        },
+        "b-firing-i": {
+          "value": ""
+        },
+        "b-cord-holes": {
+          "value": "48"
+        },
+        "b-cord-trunkline-len": {
+          "value": ""
+        },
+        "b-cord-downline-len": {
+          "value": "16.8"
+        },
+        "b-cord-core-load": {
+          "value": ""
+        },
+        "b-cord-vod": {
+          "value": ""
+        },
+        "b-fuse-len": {
+          "value": ""
+        },
+        "b-fuse-rate": {
+          "value": ""
+        },
+        "b-igniter-type": {
+          "value": "25.0"
+        },
+        "b-igniter-len": {
+          "value": ""
+        },
+        "b-bench-h": {
+          "value": "15"
+        },
+        "b-hole-inclination": {
+          "value": "10"
+        },
+        "b-hole-azimuth": {
+          "value": "135"
+        },
+        "b-sg-exp": {
+          "value": "1.25"
+        },
+        "b-sg-rock": {
+          "value": "2.65"
+        },
+        "b-kd-corr": {
+          "value": "1.0"
+        },
+        "b-ks-corr": {
+          "value": "1.25"
+        },
+        "b-kuz-a": {
+          "value": "13.5"
+        },
+        "b-airdeck-pct": {
+          "value": ""
+        },
+        "b-row-delay-ms": {
+          "value": "43"
+        },
+        "grid-exp-preset": {
+          "value": "emulsion"
+        },
+        "grid-rbs-val": {
+          "value": "138"
+        },
+        "grid-deck-count": {
+          "value": "1"
+        },
+        "grid-deck-gap": {
+          "value": "0"
+        },
+        "grid-monitor-distance": {
+          "value": ""
+        },
+        "grid-max-charge-delay": {
+          "value": "218.97"
+        },
+        "grid-vibration-k": {
+          "value": ""
+        },
+        "grid-vibration-n": {
+          "value": ""
+        },
+        "grid-target-tonnage": {
+          "value": ""
+        },
+        "grid-num-rows": {
+          "value": "4"
+        },
+        "grid-pattern-type": {
+          "value": ""
+        },
+        "grid-num-holes": {
+          "value": "12"
+        },
+        "grid-timing-mode": {
+          "value": "vcut"
+        },
+        "grid-sequence-order": {
+          "value": "ltr-ttb"
+        },
+        "grid-sequence-numbering": {
+          "value": "ascending"
+        },
+        "manual-hole-number-input": {
+          "value": "1"
+        },
+        "bench-floor-z": {
+          "value": ""
+        },
+        "bench-scale-real-len": {
+          "value": ""
+        },
+        "bench-scale-slider": {
+          "value": "100"
+        },
+        "loading-exp-type": {
+          "value": "emulsion"
+        },
+        "loading-bag-size": {
+          "value": "custom_unit"
+        },
+        "loading-unit-kg": {
+          "value": "25"
+        },
+        "loading-override-kg": {
+          "value": ""
+        },
+        "loading-search-hole": {
+          "value": ""
+        },
+        "d-rig-price": {
+          "value": ""
+        },
+        "d-rig-residual": {
+          "value": ""
+        },
+        "d-life-hours": {
+          "value": ""
+        },
+        "d-interest-rate": {
+          "value": ""
+        },
+        "d-interest-years": {
+          "value": ""
+        },
+        "d-work-hours-yr": {
+          "value": ""
+        },
+        "d-maintenance-rate": {
+          "value": ""
+        },
+        "d-power-kw": {
+          "value": ""
+        },
+        "d-energy-price": {
+          "value": ""
+        },
+        "d-load-factor": {
+          "value": ""
+        },
+        "d-diesel-consumption": {
+          "value": ""
+        },
+        "d-diesel-price": {
+          "value": ""
+        },
+        "d-labor-cost-hourly": {
+          "value": ""
+        },
+        "d-bit-price": {
+          "value": ""
+        },
+        "d-bit-service-length": {
+          "value": "863.4"
+        },
+        "d-cost-production-rate": {
+          "value": "25.4"
+        },
+        "d-hourly-support-cost": {
+          "value": ""
+        },
+        "d-consumables-per-meter": {
+          "value": ""
+        },
+        "grid-cost-anfo-per-kg": {
+          "value": "0.85"
+        },
+        "grid-cost-emulsion-per-kg": {
+          "value": "1.15"
+        },
+        "grid-cost-heavy-anfo-per-kg": {
+          "value": ""
+        },
+        "grid-cost-slurry-per-kg": {
+          "value": ""
+        },
+        "grid-cost-dynamite-per-kg": {
+          "value": ""
+        },
+        "grid-cost-tube-per-m": {
+          "value": ""
+        },
+        "grid-cost-detonator-per-hole": {
+          "value": "12.0"
+        },
+        "grid-cost-primer-per-hole": {
+          "value": "6.5"
+        },
+        "grid-cost-connector-per-hole": {
+          "value": ""
+        },
+        "grid-cost-stemming-per-hole": {
+          "value": ""
+        },
+        "grid-cost-other-accessory-per-hole": {
+          "value": ""
+        },
+        "grid-drilling-cost-source": {
+          "value": "manual"
+        },
+        "grid-cost-drilling-per-meter": {
+          "value": "12.5"
+        },
+        "grid-blast-labor-source": {
+          "value": "calculated"
+        },
+        "grid-blast-crew-size": {
+          "value": ""
+        },
+        "grid-blast-hourly-wage": {
+          "value": ""
+        },
+        "grid-blast-labor-hours": {
+          "value": ""
+        },
+        "grid-cost-blast-labor-per-blast": {
+          "value": ""
+        },
+        "grid-cost-loading-per-blast": {
+          "value": ""
+        },
+        "grid-cost-transport-per-blast": {
+          "value": ""
+        },
+        "grid-cost-other-per-blast": {
+          "value": ""
+        },
+        "grid-cost-overhead-percent": {
+          "value": ""
+        },
+        "fin-waste-pct": {
+          "value": "5"
+        },
+        "fin-selling-price": {
+          "value": "4.5"
+        },
+        "grid-scenario-name": {
+          "value": ""
+        },
+        "grid-scenario-select": {
+          "value": ""
+        }
+      },
+      "activeTab": "tab-drilling"
+    }
+  },
+  {
+    "id": "rd_1797019066762",
+    "name": "أسلوب A: PDC + ANFO + NONEL",
+    "operator": "أسامة معن المساعفة",
+    "project": "منجم A (حفر PDC + ANFO + NONEL)",
+    "savedAt": "12/11/2026, 7:57:46 PM",
+    "metrics": {
+      "grid-res-total-cost": {
+        "raw": "16,910.50",
+        "num": 16910.5
+      },
+      "grid-res-direct-cost": {
+        "raw": "16,910.50",
+        "num": 16910.5
+      },
+      "grid-res-explosive-cost": {
+        "raw": "4,867.29",
+        "num": 4867.29
+      },
+      "grid-res-blast-labor-cost": {
+        "raw": "0.00",
+        "num": 0
+      },
+      "grid-res-drilling-cost": {
+        "raw": "11,353.20",
+        "num": 11353.2
+      },
+      "grid-res-accessory-cost": {
+        "raw": "690.00",
+        "num": 690
+      },
+      "grid-res-combined-cost-tonne": {
+        "raw": "0.73",
+        "num": 0.73
+      },
+      "grid-res-total-holes": {
+        "raw": "60",
+        "num": 60
+      },
+      "grid-res-charge-hole": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-total-exp": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-b": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-s": {
+        "raw": "3.80",
+        "num": 3.8
+      },
+      "grid-res-pf": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-rock-tons": {
+        "raw": "Enter required inputs",
+        "num": null
+      },
+      "grid-res-hole-delay": {
+        "raw": "15",
+        "num": 15
+      },
+      "calc-pit-name": {
+        "raw": "منجم A (حفر PDC + ANFO + NONEL)",
+        "num": null
+      },
+      "calc-hole-length": {
+        "raw": "13.05",
+        "num": 13.05
+      },
+      "calc-total-drill-length": {
+        "raw": "783.0",
+        "num": 783
+      },
+      "calc-total-time-hr": {
+        "raw": "—",
+        "num": null
+      },
+      "calc-cost-per-hour": {
+        "raw": "—",
+        "num": null
+      },
+      "calc-cost-per-day": {
+        "raw": "—",
+        "num": null
+      }
+    },
+    "snapshot": {
+      "values": {
+        "unit-system-select": {
+          "value": "metric"
+        },
+        "input-operator-name": {
+          "value": "أسامة معن المساعفة"
+        },
+        "input-project-name": {
+          "value": "منجم A (حفر PDC + ANFO + NONEL)"
+        },
+        "btype": {
+          "value": "pdc"
+        },
+        "d-steel-rho": {
+          "value": ""
+        },
+        "d-rho": {
+          "value": "2650"
+        },
+        "d-sonic-c": {
+          "value": ""
+        },
+        "d-d-known": {
+          "value": ""
+        },
+        "d-pot": {
+          "value": ""
+        },
+        "d-impact-v": {
+          "value": ""
+        },
+        "d-pr-known": {
+          "value": "22.8"
+        },
+        "d-d-new": {
+          "value": "115"
+        },
+        "d-cr-psi": {
+          "value": "15000"
+        },
+        "d-extra-p": {
+          "value": ""
+        },
+        "d-extra-d": {
+          "value": ""
+        },
+        "d-extra-rc": {
+          "value": ""
+        },
+        "d-extra-eg": {
+          "value": ""
+        },
+        "d-extra-ng": {
+          "value": ""
+        },
+        "d-extra-lf": {
+          "value": ""
+        },
+        "d-extra-ip": {
+          "value": ""
+        },
+        "fluid-medium": {
+          "value": "air"
+        },
+        "fluid-rho": {
+          "value": ""
+        },
+        "fluid-particle": {
+          "value": ""
+        },
+        "fluid-hole": {
+          "value": "0.115"
+        },
+        "fluid-pipe": {
+          "value": ""
+        },
+        "fluid-air": {
+          "value": ""
+        },
+        "fluid-rop": {
+          "value": ""
+        },
+        "d-bit-d": {
+          "value": "115"
+        },
+        "d-nr-rpm": {
+          "value": ""
+        },
+        "d-er-thrust": {
+          "value": ""
+        },
+        "d-elimit": {
+          "value": ""
+        },
+        "d-k-hard": {
+          "value": ""
+        },
+        "d-quartz-pct": {
+          "value": ""
+        },
+        "d-extra-cr": {
+          "value": "15000"
+        },
+        "d-bench-h": {
+          "value": "12"
+        },
+        "d-hole-inclination": {
+          "value": "5"
+        },
+        "d-hole-azimuth": {
+          "value": "90"
+        },
+        "d-subdrill-j": {
+          "value": "1.0"
+        },
+        "d-pr-active": {
+          "value": "0.38"
+        },
+        "d-spacing-s": {
+          "value": "3.8"
+        },
+        "d-burden-b": {
+          "value": "3.2"
+        },
+        "d-tower-type": {
+          "value": ""
+        },
+        "d-efficiency": {
+          "value": "0.80"
+        },
+        "d-collar-err": {
+          "value": "0.15"
+        },
+        "d-ang-dev": {
+          "value": "1.5"
+        },
+        "d-extra-life": {
+          "value": "800"
+        },
+        "d-extra-change": {
+          "value": "20"
+        },
+        "b-aws-exp": {
+          "value": "912"
+        },
+        "b-rho-exp": {
+          "value": "0.85"
+        },
+        "b-vod-exp": {
+          "value": "3600"
+        },
+        "b-j-heat": {
+          "value": ""
+        },
+        "b-diam-mm": {
+          "value": "115"
+        },
+        "b-mw-exp": {
+          "value": ""
+        },
+        "b-elem-x": {
+          "value": ""
+        },
+        "b-elem-y": {
+          "value": ""
+        },
+        "b-elem-z": {
+          "value": ""
+        },
+        "b-temp-c": {
+          "value": ""
+        },
+        "b-extra-hp": {
+          "value": ""
+        },
+        "b-extra-he": {
+          "value": ""
+        },
+        "b-extra-qp": {
+          "value": ""
+        },
+        "b-extra-nqv": {
+          "value": ""
+        },
+        "b-extra-ngas": {
+          "value": ""
+        },
+        "b-extra-pressure": {
+          "value": ""
+        },
+        "b-extra-volume": {
+          "value": ""
+        },
+        "b-initiation-type": {
+          "value": "nonel"
+        },
+        "b-booster-type": {
+          "value": "cast_400"
+        },
+        "b-nonel-holes": {
+          "value": "60"
+        },
+        "b-nonel-downline-len": {
+          "value": "14"
+        },
+        "b-nonel-trunk-spacing": {
+          "value": "3.8"
+        },
+        "b-nonel-surface-delay": {
+          "value": "15"
+        },
+        "b-nonel-in-hole-delay": {
+          "value": ""
+        },
+        "b-nonel-rows": {
+          "value": "5"
+        },
+        "b-nonel-row-delay": {
+          "value": "38"
+        },
+        "b-booster-unit-mass": {
+          "value": "0.4"
+        },
+        "b-booster-length": {
+          "value": "0.12"
+        },
+        "b-det-category": {
+          "value": "electric_short"
+        },
+        "b-wire-material": {
+          "value": "custom"
+        },
+        "b-r-det": {
+          "value": ""
+        },
+        "b-elec-circuit-type": {
+          "value": "series"
+        },
+        "b-n-caps": {
+          "value": "60"
+        },
+        "b-parallel-rows": {
+          "value": "5"
+        },
+        "b-wire-len": {
+          "value": ""
+        },
+        "b-wire-r-per-1000": {
+          "value": ""
+        },
+        "b-connecting-wire-r": {
+          "value": ""
+        },
+        "b-firing-i": {
+          "value": ""
+        },
+        "b-cord-holes": {
+          "value": "60"
+        },
+        "b-cord-trunkline-len": {
+          "value": ""
+        },
+        "b-cord-downline-len": {
+          "value": "13.5"
+        },
+        "b-cord-core-load": {
+          "value": ""
+        },
+        "b-cord-vod": {
+          "value": ""
+        },
+        "b-fuse-len": {
+          "value": ""
+        },
+        "b-fuse-rate": {
+          "value": ""
+        },
+        "b-igniter-type": {
+          "value": "25.0"
+        },
+        "b-igniter-len": {
+          "value": ""
+        },
+        "b-bench-h": {
+          "value": "12"
+        },
+        "b-hole-inclination": {
+          "value": "5"
+        },
+        "b-hole-azimuth": {
+          "value": "90"
+        },
+        "b-sg-exp": {
+          "value": "0.85"
+        },
+        "b-sg-rock": {
+          "value": "2.65"
+        },
+        "b-kd-corr": {
+          "value": "1.0"
+        },
+        "b-ks-corr": {
+          "value": "1.15"
+        },
+        "b-kuz-a": {
+          "value": "13.5"
+        },
+        "b-airdeck-pct": {
+          "value": ""
+        },
+        "b-row-delay-ms": {
+          "value": "38"
+        },
+        "grid-exp-preset": {
+          "value": "anfo"
+        },
+        "grid-rbs-val": {
+          "value": "100"
+        },
+        "grid-deck-count": {
+          "value": "1"
+        },
+        "grid-deck-gap": {
+          "value": "0"
+        },
+        "grid-monitor-distance": {
+          "value": ""
+        },
+        "grid-max-charge-delay": {
+          "value": "95.44"
+        },
+        "grid-vibration-k": {
+          "value": ""
+        },
+        "grid-vibration-n": {
+          "value": ""
+        },
+        "grid-target-tonnage": {
+          "value": ""
+        },
+        "grid-num-rows": {
+          "value": "5"
+        },
+        "grid-pattern-type": {
+          "value": "aligned"
+        },
+        "grid-num-holes": {
+          "value": "12"
+        },
+        "grid-timing-mode": {
+          "value": "delay"
+        },
+        "grid-sequence-order": {
+          "value": "ltr-ttb"
+        },
+        "grid-sequence-numbering": {
+          "value": "ascending"
+        },
+        "manual-hole-number-input": {
+          "value": "1"
+        },
+        "bench-floor-z": {
+          "value": ""
+        },
+        "bench-scale-real-len": {
+          "value": ""
+        },
+        "bench-scale-slider": {
+          "value": "100"
+        },
+        "loading-exp-type": {
+          "value": "anfo"
+        },
+        "loading-bag-size": {
+          "value": "custom_unit"
+        },
+        "loading-unit-kg": {
+          "value": ""
+        },
+        "loading-override-kg": {
+          "value": ""
+        },
+        "loading-search-hole": {
+          "value": ""
+        },
+        "d-rig-price": {
+          "value": ""
+        },
+        "d-rig-residual": {
+          "value": ""
+        },
+        "d-life-hours": {
+          "value": ""
+        },
+        "d-interest-rate": {
+          "value": ""
+        },
+        "d-interest-years": {
+          "value": ""
+        },
+        "d-work-hours-yr": {
+          "value": ""
+        },
+        "d-maintenance-rate": {
+          "value": ""
+        },
+        "d-power-kw": {
+          "value": ""
+        },
+        "d-energy-price": {
+          "value": ""
+        },
+        "d-load-factor": {
+          "value": ""
+        },
+        "d-diesel-consumption": {
+          "value": ""
+        },
+        "d-diesel-price": {
+          "value": ""
+        },
+        "d-labor-cost-hourly": {
+          "value": ""
+        },
+        "d-bit-price": {
+          "value": ""
+        },
+        "d-bit-service-length": {
+          "value": "543.7"
+        },
+        "d-cost-production-rate": {
+          "value": "17.5"
+        },
+        "d-hourly-support-cost": {
+          "value": ""
+        },
+        "d-consumables-per-meter": {
+          "value": ""
+        },
+        "grid-cost-anfo-per-kg": {
+          "value": "0.85"
+        },
+        "grid-cost-emulsion-per-kg": {
+          "value": ""
+        },
+        "grid-cost-heavy-anfo-per-kg": {
+          "value": ""
+        },
+        "grid-cost-slurry-per-kg": {
+          "value": ""
+        },
+        "grid-cost-dynamite-per-kg": {
+          "value": ""
+        },
+        "grid-cost-tube-per-m": {
+          "value": ""
+        },
+        "grid-cost-detonator-per-hole": {
+          "value": "6.5"
+        },
+        "grid-cost-primer-per-hole": {
+          "value": "5.0"
+        },
+        "grid-cost-connector-per-hole": {
+          "value": ""
+        },
+        "grid-cost-stemming-per-hole": {
+          "value": ""
+        },
+        "grid-cost-other-accessory-per-hole": {
+          "value": ""
+        },
+        "grid-drilling-cost-source": {
+          "value": "manual"
+        },
+        "grid-cost-drilling-per-meter": {
+          "value": "14.5"
+        },
+        "grid-blast-labor-source": {
+          "value": "calculated"
+        },
+        "grid-blast-crew-size": {
+          "value": ""
+        },
+        "grid-blast-hourly-wage": {
+          "value": ""
+        },
+        "grid-blast-labor-hours": {
+          "value": ""
+        },
+        "grid-cost-blast-labor-per-blast": {
+          "value": ""
+        },
+        "grid-cost-loading-per-blast": {
+          "value": ""
+        },
+        "grid-cost-transport-per-blast": {
+          "value": ""
+        },
+        "grid-cost-other-per-blast": {
+          "value": ""
+        },
+        "grid-cost-overhead-percent": {
+          "value": ""
+        },
+        "fin-waste-pct": {
+          "value": "8"
+        },
+        "fin-selling-price": {
+          "value": "4.5"
+        },
+        "grid-scenario-name": {
+          "value": ""
+        },
+        "grid-scenario-select": {
+          "value": ""
+        }
+      },
+      "activeTab": "tab-drilling"
+    }
+  }
+]
